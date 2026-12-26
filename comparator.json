@@ -1,0 +1,9 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "OneFactorization.perfect_one_factorization_conjecture.variants.prime_add_one",
+    "OneFactorization.perfect_one_factorization_conjecture.variants.two_mul_prime"
+  ],
+  "enable_nanoda": false
+}

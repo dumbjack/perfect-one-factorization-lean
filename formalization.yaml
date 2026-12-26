@@ -1,0 +1,28 @@
+schema_version: "0.4"
+title: "Perfect 1-Factorizations of K_{p+1} and K_{2p}"
+description: >
+  Lean 4 formalization by Gemini Neon of the two classical infinite families of perfect
+  1-factorizations of complete graphs (OneFactorization.perfect_one_factorization_conjecture.variants.prime_add_one
+  and OneFactorization.perfect_one_factorization_conjecture.variants.two_mul_prime from
+  google-deepmind/formal-conjectures): Kotzig's GK_{p+1} construction for K_{p+1} and the
+  Anderson–Nakamura GA_{2p} construction for K_{2p}, for every odd prime p.
+authors:
+  - name: "Hong Haomiao (洪浩淼)"
+    github: "dumbjack"
+    email: "281856524+dumbjack@users.noreply.github.com"
+  - name: "Gemini Neon"
+    role: "AI formalization"
+source:
+  repository: "https://github.com/google-deepmind/formal-conjectures"
+  file: "FormalConjectures/Wikipedia/OneFactorization.lean"
+  theorems:
+    - "OneFactorization.perfect_one_factorization_conjecture.variants.prime_add_one"
+    - "OneFactorization.perfect_one_factorization_conjecture.variants.two_mul_prime"
+references:
+  - "A. Kotzig, Hamilton graphs and Hamilton circuits, in Theory of Graphs and its Applications (Proc. Sympos. Smolenice, 1963), Publ. House Czechoslovak Acad. Sci., Prague (1964), 63–82."
+  - "B. A. Anderson, Finite topologies and Hamiltonian paths, J. Combin. Theory Ser. B 14 (1973), 87–93."
+  - "G. Nakamura, Perfect 1-factorizations of K_{2p} (1975); cf. M. Kobayashi, On perfect one-factorization of the complete graph K_{2p}, Graphs Combin. 5 (1989), 351–353."
+  - "W. D. Wallis, One-Factorizations, Chapter 16: Perfect Factorizations, Springer (1997)."
+lean_version: "leanprover/lean4:v4.36.0"
+mathlib_rev: "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+license: "Apache-2.0"
