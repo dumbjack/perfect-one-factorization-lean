@@ -1,28 +1,108 @@
-schema_version: "0.4"
-title: "Perfect 1-Factorizations of K_{p+1} and K_{2p}"
-description: >
-  Lean 4 formalization by Gemini Neon of the two classical infinite families of perfect
-  1-factorizations of complete graphs (OneFactorization.perfect_one_factorization_conjecture.variants.prime_add_one
-  and OneFactorization.perfect_one_factorization_conjecture.variants.two_mul_prime from
-  google-deepmind/formal-conjectures): Kotzig's GK_{p+1} construction for K_{p+1} and the
-  Anderson–Nakamura GA_{2p} construction for K_{2p}, for every odd prime p.
-authors:
-  - name: "Hong Haomiao (洪浩淼)"
-    github: "dumbjack"
-    email: "281856524+dumbjack@users.noreply.github.com"
-  - name: "Gemini Neon"
-    role: "AI formalization"
-source:
-  repository: "https://github.com/google-deepmind/formal-conjectures"
-  file: "FormalConjectures/Wikipedia/OneFactorization.lean"
-  theorems:
-    - "OneFactorization.perfect_one_factorization_conjecture.variants.prime_add_one"
-    - "OneFactorization.perfect_one_factorization_conjecture.variants.two_mul_prime"
-references:
-  - "A. Kotzig, Hamilton graphs and Hamilton circuits, in Theory of Graphs and its Applications (Proc. Sympos. Smolenice, 1963), Publ. House Czechoslovak Acad. Sci., Prague (1964), 63–82."
-  - "B. A. Anderson, Finite topologies and Hamiltonian paths, J. Combin. Theory Ser. B 14 (1973), 87–93."
-  - "G. Nakamura, Perfect 1-factorizations of K_{2p} (1975); cf. M. Kobayashi, On perfect one-factorization of the complete graph K_{2p}, Graphs Combin. 5 (1989), 351–353."
-  - "W. D. Wallis, One-Factorizations, Chapter 16: Perfect Factorizations, Springer (1997)."
-lean_version: "leanprover/lean4:v4.36.0"
-mathlib_rev: "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
-license: "Apache-2.0"
+version: v0.4
+project:
+  name: Perfect 1-Factorizations of K_{p+1} and K_{2p}
+  description: 'Lean 4 formalization by Gemini Neon of the two classical infinite
+    families of perfect 1-factorizations of complete graphs (OneFactorization.perfect_one_factorization_conjecture.variants.prime_add_one
+    and OneFactorization.perfect_one_factorization_conjecture.variants.two_mul_prime
+    from google-deepmind/formal-conjectures): Kotzig''s GK_{p+1} construction for
+    K_{p+1} and the Anderson–Nakamura GA_{2p} construction for K_{2p}, for every odd
+    prime p.'
+  authors:
+  - 洪浩淼 (Hong Haomiao)
+  license: Apache-2.0
+  responsible_maintainers:
+  - 洪浩淼 (Hong Haomiao)
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 05C70
+  - 05C45
+sources:
+- title: Hamilton graphs and Hamilton circuits
+  authors:
+  - Anton Kotzig
+  location: Theory of Graphs and its Applications (1964), 63–82
+  type: paper
+  relationship: formalizes
+  note: A. Kotzig, Hamilton graphs and Hamilton circuits, in Theory of Graphs and
+    its Applications (Proc. Sympos. Smolenice, 1963), Publ. House Czechoslovak Acad.
+    Sci., Prague (1964), 63–82.
+- title: Finite topologies and Hamiltonian paths
+  authors:
+  - Bruce A. Anderson
+  location: J. Combin. Theory Ser. B 14 (1973), 87–93
+  type: paper
+  relationship: formalizes
+  note: B. A. Anderson, Finite topologies and Hamiltonian paths, J. Combin. Theory
+    Ser. B 14 (1973), 87–93.
+- title: On perfect one-factorization of the complete graph K_{2p}
+  authors:
+  - Midori Kobayashi
+  location: Graphs Combin. 5 (1989), 351–353
+  type: paper
+  relationship: background
+  note: G. Nakamura, Perfect 1-factorizations of K_{2p} (1975); cf. M. Kobayashi,
+    On perfect one-factorization of the complete graph K_{2p}, Graphs Combin. 5 (1989),
+    351–353.
+- title: One-Factorizations (Chapter 16)
+  authors:
+  - Walter D. Wallis
+  location: Springer (1997)
+  type: book
+  relationship: background
+  note: 'W. D. Wallis, One-Factorizations, Chapter 16: Perfect Factorizations, Springer
+    (1997).'
+- title: google-deepmind/formal-conjectures (FormalConjectures/Wikipedia/OneFactorization.lean)
+  location: https://github.com/google-deepmind/formal-conjectures/blob/d3dbc6f0a6e87ee69238d653b045db30ca5a6c63/FormalConjectures/Wikipedia/OneFactorization.lean
+  type: other
+  relationship: adapts
+  note: 'Source of the target statement(s): OneFactorization.perfect_one_factorization_conjecture.variants.prime_add_one,
+    OneFactorization.perfect_one_factorization_conjecture.variants.two_mul_prime.'
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures/blob/d3dbc6f0a6e87ee69238d653b045db30ca5a6c63/FormalConjectures/Wikipedia/OneFactorization.lean
+  relationship: adapts
+  note: Adapted the statement(s) of OneFactorization.perfect_one_factorization_conjecture.variants.prime_add_one,
+    OneFactorization.perfect_one_factorization_conjecture.variants.two_mul_prime for
+    the standalone challenge.
+status:
+  scope: 'Lean 4 formalization by Gemini Neon of the two classical infinite families
+    of perfect 1-factorizations of complete graphs (OneFactorization.perfect_one_factorization_conjecture.variants.prime_add_one
+    and OneFactorization.perfect_one_factorization_conjecture.variants.two_mul_prime
+    from google-deepmind/formal-conjectures): Kotzig''s GK_{p+1} construction for
+    K_{p+1} and the Anderson–Nakamura GA_{2p} construction for K_{2p}, for every odd
+    prime p.'
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+build:
+  lean_toolchain: leanprover/lean4:v4.36.0
+  mathlib_rev: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+  command: lake build Challenge Solution
+automation:
+  methods:
+  - method: agent
+    models:
+    - Gemini Neon
+    framework: Lean 4 proof development, debugging, and verification
+    tool_setup: Lean 4.36.0 with Mathlib, Lake, standalone lean -o re-compilation,
+      axiom checks, and pp.all statement parity checks.
+  notes: Formalized by Gemini Neon under the direction of 洪浩淼 (Hong Haomiao, @dumbjack),
+    who maintains this repository. No independent human review of the proof is claimed.
+review:
+  status: agent-reviewed
+  notes: Independent Lean 4.36.0 re-compilation (lake env lean -o and lake build Challenge
+    Solution), axiom checks, and pp.all target type parity checks passed. No independent
+    human review is claimed.
+alignment:
+  namespace: OneFactorization
+  statements:
+  - name: perfect_one_factorization_conjecture.variants.prime_add_one
+    status: exact
+    note: Target declaration checked against FormalConjectures/Wikipedia/OneFactorization.lean.
+  - name: perfect_one_factorization_conjecture.variants.two_mul_prime
+    status: exact
+    note: Target declaration checked against FormalConjectures/Wikipedia/OneFactorization.lean.
